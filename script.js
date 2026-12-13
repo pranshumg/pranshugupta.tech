@@ -3,13 +3,15 @@
   const toggle = document.getElementById('themeToggle');
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-  const isDark = () =>
-    root.dataset.theme
-      ? root.dataset.theme === 'dark'
-      : window.matchMedia('(prefers-color-scheme: dark)').matches;
+  // Light is the default; dark only when the visitor picks it with the toggle
+  const isDark = () => root.dataset.theme === 'dark';
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  const favicon = document.getElementById('favicon');
 
   const setTheme = (theme) => {
     root.dataset.theme = theme;
+    if (themeColor) themeColor.content = theme === 'dark' ? '#0e0e0e' : '#f7f7f5';
+    if (favicon) favicon.href = theme === 'dark' ? 'favicon-dark.svg' : 'favicon.svg';
     try { localStorage.setItem('theme', theme); } catch (e) {}
   };
 
