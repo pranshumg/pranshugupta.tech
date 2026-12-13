@@ -11,7 +11,7 @@
   const setTheme = (theme) => {
     root.dataset.theme = theme;
     if (themeColor) themeColor.content = theme === 'dark' ? '#0e0e0e' : '#f7f7f5';
-    if (favicon) favicon.href = theme === 'dark' ? 'favicon-dark.svg' : 'favicon.svg';
+    if (favicon) favicon.href = theme === 'dark' ? 'favicon-dark.svg?v=2' : 'favicon.svg?v=2';
     try { localStorage.setItem('theme', theme); } catch (e) {}
   };
 
