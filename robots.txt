@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pranshugupta.tech/sitemap.xml
+Sitemap: https://pranshumg.dev/sitemap.xml

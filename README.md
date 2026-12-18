@@ -1,3 +1,3 @@
-# pranshugupta.tech
+# pranshumg.dev
 
 my personal portfolio website
